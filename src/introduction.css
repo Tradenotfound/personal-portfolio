@@ -1,0 +1,42 @@
+.introduction{
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    gap: 10%;
+}
+.introduction #intro1{
+    color: gray;
+}
+.introduction .introButtons{
+    align-items: center;
+}
+.introduction .introButtons #button1{
+    background-color: rgb(145, 85, 250);
+    padding: 10px;
+    border-radius: 15px;
+    transition: transform 0.2s ease;
+}
+.introduction .introButtons #button2{
+    border: 2px solid rgb(145, 85, 250);
+    padding: 10px;
+    border-radius: 15px;
+    transition: transform 0.2s ease;
+}
+.introduction .introButtons #button1:active,.introduction .introButtons #button2:active{
+    background-color: rgb(92, 53, 160);
+    transform: scale(1.1);
+}
+.introduction .introButtons #button1:hover,.introduction .introButtons #button2:hover{
+    transform: translateY(-5px);
+}
+#pfp{
+    width: 360px;
+    border-radius: 30%;
+    border: 5px solid rgb(145, 85, 250);
+}
+html{
+    scroll-behavior: smooth;
+}
+

@@ -1,0 +1,41 @@
+.projects{
+    margin: 100px 200px 100px 200px;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+}
+#projectTitle{
+    color: rgb(145, 85, 250);
+}
+
+.projects .projectExamples{
+    border: 1px solid rgb(145, 85, 250);
+    padding: 20px;
+    border-radius: 20px;
+    max-width: 40%;
+    margin: 20px;
+    transition: transform 0.2s ease;
+    color: gray;
+}
+
+.projects .projectExamples #logo{
+    width: 100%;
+    border-radius: 50px;
+    max-height: 200px;
+    object-fit: contain;
+}
+.projects .projectExamples #projectExampleHeader{
+    border-left: 5px solid rgb(145, 85, 250);
+    padding-left: 10px;
+    font-size: 25px;
+    color: rgb(145, 85, 250);
+}
+
+.projects .projectExamples:hover{
+    transform: translateY(-15px);
+    box-shadow: 0px 5px 15px rgb(145, 85, 250);
+}
+#projectTitle{
+    margin: 100px 200px 100px 200px;
+    font-size: 20px;
+}

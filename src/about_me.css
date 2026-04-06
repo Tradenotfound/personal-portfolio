@@ -1,0 +1,26 @@
+.aboutme{
+    color: white;
+    margin: 100px 200px 100px 200px;
+}
+.aboutme .infos{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    text-align: center;
+    color: gray;
+}
+.aboutme .infos ul{
+    list-style-type: none;
+}
+
+.aboutme .infos ul li{
+    padding: 10px;
+}
+.aboutme .infos ul li:hover{
+    transform: scale(1.1);
+    color: white;
+    text-shadow: 5px 5px 40px rgb(128, 76, 219);
+}
+.aboutme .infos #infoColor{
+    color: rgb(145, 85, 250);
+}

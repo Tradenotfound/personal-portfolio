@@ -1,0 +1,7 @@
+.contacts{
+    color: white;
+    background-color: rgb(27, 21, 34);
+    padding: 100px;
+    display: flex;
+    justify-content: space-evenly;
+}
